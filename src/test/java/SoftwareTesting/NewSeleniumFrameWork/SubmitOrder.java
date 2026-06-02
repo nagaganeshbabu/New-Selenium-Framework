@@ -22,7 +22,8 @@ public class SubmitOrder extends BaseTest {
 	@Test (dataProvider = "getData", groups = {"purches"})
 	public void orderProduct(HashMap<String, String> input) throws IOException, InterruptedException {
 		// TODO Auto-generated method stub
-		productCatlogPage productCatlogPage = LandingPage.loginPage(input.get("email") , input.get("password"));
+		
+		productCatlogPage productCatlogPage = LoginPage.loginPage(input.get("email") , input.get("password"));
 		productCatlogPage.productsItems(input.get("name"));
 		productCatlogPage.addToCart(input.get("name"));
 		CartPage CartPage = productCatlogPage.goToCart();

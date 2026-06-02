@@ -19,11 +19,11 @@ public class ErrorValidation extends BaseTest {
 	@Test(groups = {"ErrorHandling"} , retryAnalyzer=Retry.class)
 	public void errorLogins() {
 		
-		LandingPage.loginPage("testing1212@gmail.com", "Naga@112");
+		LoginPage.loginPage("testing1212@gmail.com", "Naga@112");
 		
-		System.out.println(LandingPage.errorMessage());
+		System.out.println(LoginPage.errorMessage());
 
-		Assert.assertEquals("Incorrect email or password.", LandingPage.errorMessage());
+		Assert.assertEquals("Incorrect email or password.", LoginPage.errorMessage());
 		
 
 	}
@@ -33,14 +33,14 @@ public class ErrorValidation extends BaseTest {
 	public void errorItem() throws IOException, InterruptedException {
 		// TODO Auto-generated method stub
 		String name = "ZARA COAT 3";
-		productCatlogPage productCatlogPage = LandingPage.loginPage("testing121212@gmail.com", "Naga@1212");
+		productCatlogPage productCatlogPage = LoginPage.loginPage("testing121212@gmail.com", "Naga@1212");
 		productCatlogPage.productsItems(name);
 		productCatlogPage.addToCart(name);
 		CartPage CartPage = productCatlogPage.goToCart();
 
 		boolean check = CartPage.chekItemsInCart("ZARA COAT 33");
 		Assert.assertFalse(check);
-		
+		//hi this is ganesh naga
 
 	}
 	

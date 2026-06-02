@@ -27,7 +27,7 @@ import SoftWareTestingPageObjects.LandingPage;
 public class BaseTest {
 
 	public WebDriver driver;
-	public LandingPage LandingPage;
+	public LandingPage LoginPage;
 
 	public WebDriver InitilalizeDriver() throws IOException {
 //		
@@ -74,10 +74,12 @@ public class BaseTest {
 	public LandingPage lunchApplication() throws IOException {
 
 		driver = InitilalizeDriver();
-		LandingPage = new LandingPage(driver);
-		LandingPage.goTo();
+		LoginPage = new LandingPage(driver);
+		LoginPage.goTo();
+		
+		return LoginPage;
 
-		return LandingPage;
+		
 
 	}
 	

@@ -2,45 +2,31 @@
 <testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-02-27T12:47:42 IST" name="Default suite" finished-at="2026-02-27T12:48:09 IST" duration-ms="26670">
+  <suite started-at="2026-06-02T20:36:06 IST" name="Default suite" finished-at="2026-06-02T20:36:19 IST" duration-ms="13052">
     <groups>
-      <group name="purches">
-        <method signature="SubmitOrder.orderProduct(java.util.HashMap)[pri:0, instance:SoftwareTesting.NewSeleniumFrameWork.SubmitOrder@dd05255]" name="orderProduct" class="SoftwareTesting.NewSeleniumFrameWork.SubmitOrder"/>
-      </group> <!-- purches -->
+      <group name="ErrorHandling">
+        <method signature="ErrorValidation.errorLogins()[pri:0, instance:SoftwareTesting.NewSeleniumFrameWork.ErrorValidation@5bda8e08]" name="errorLogins" class="SoftwareTesting.NewSeleniumFrameWork.ErrorValidation"/>
+      </group> <!-- ErrorHandling -->
     </groups>
-    <test started-at="2026-02-27T12:47:42 IST" name="Default test" finished-at="2026-02-27T12:48:09 IST" duration-ms="26670">
-      <class name="SoftwareTesting.NewSeleniumFrameWork.SubmitOrder">
-        <test-method is-config="true" signature="lunchApplication()[pri:0, instance:SoftwareTesting.NewSeleniumFrameWork.SubmitOrder@dd05255]" started-at="2026-02-27T12:47:42 IST" name="lunchApplication" finished-at="2026-02-27T12:47:49 IST" duration-ms="6626" status="PASS">
+    <test started-at="2026-06-02T20:36:06 IST" name="Default test" finished-at="2026-06-02T20:36:19 IST" duration-ms="13052">
+      <class name="SoftwareTesting.NewSeleniumFrameWork.ErrorValidation">
+        <test-method is-config="true" signature="lunchApplication()[pri:0, instance:SoftwareTesting.NewSeleniumFrameWork.ErrorValidation@5bda8e08]" started-at="2026-06-02T20:36:06 IST" name="lunchApplication" finished-at="2026-06-02T20:36:11 IST" duration-ms="5013" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- lunchApplication -->
-        <test-method signature="orderProduct(java.util.HashMap)[pri:0, instance:SoftwareTesting.NewSeleniumFrameWork.SubmitOrder@dd05255]" started-at="2026-02-27T12:47:49 IST" name="orderProduct" data-provider="getData" finished-at="2026-02-27T12:47:55 IST" duration-ms="5772" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[{name=ADIDAS ORIGINAL, password=Naga@1212, email=testing1212@gmail.com}]]>
-              </value>
-            </param>
-          </params>
+        <test-method signature="errorItem()[pri:0, instance:SoftwareTesting.NewSeleniumFrameWork.ErrorValidation@5bda8e08]" started-at="2026-06-02T20:36:11 IST" name="errorItem" finished-at="2026-06-02T20:36:14 IST" duration-ms="3005" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- orderProduct -->
-        <test-method is-config="true" signature="lunchApplication()[pri:0, instance:SoftwareTesting.NewSeleniumFrameWork.SubmitOrder@dd05255]" started-at="2026-02-27T12:47:55 IST" name="lunchApplication" finished-at="2026-02-27T12:48:02 IST" duration-ms="7514" status="PASS">
+        </test-method> <!-- errorItem -->
+        <test-method is-config="true" signature="lunchApplication()[pri:0, instance:SoftwareTesting.NewSeleniumFrameWork.ErrorValidation@5bda8e08]" started-at="2026-06-02T20:36:14 IST" name="lunchApplication" finished-at="2026-06-02T20:36:19 IST" duration-ms="4546" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- lunchApplication -->
-        <test-method signature="orderProduct(java.util.HashMap)[pri:0, instance:SoftwareTesting.NewSeleniumFrameWork.SubmitOrder@dd05255]" started-at="2026-02-27T12:48:02 IST" name="orderProduct" data-provider="getData" finished-at="2026-02-27T12:48:09 IST" duration-ms="6336" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[{name=IPHONE 13 PRO, password=Naga@1212, email=testing121212@gmail.com}]]>
-              </value>
-            </param>
-          </params>
+        <test-method signature="errorLogins()[pri:0, instance:SoftwareTesting.NewSeleniumFrameWork.ErrorValidation@5bda8e08]" started-at="2026-06-02T20:36:19 IST" name="errorLogins" finished-at="2026-06-02T20:36:19 IST" duration-ms="445" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- orderProduct -->
-      </class> <!-- SoftwareTesting.NewSeleniumFrameWork.SubmitOrder -->
+        </test-method> <!-- errorLogins -->
+      </class> <!-- SoftwareTesting.NewSeleniumFrameWork.ErrorValidation -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

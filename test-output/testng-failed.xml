@@ -5,7 +5,7 @@
     <classes>
       <class name="SoftwareTesting.NewSeleniumFrameWork.SubmitOrder">
         <methods>
-          <include name="orderProduct" invocation-numbers="0 1"/>
+          <include name="orderProduct" invocation-numbers="0"/>
           <include name="lunchApplication"/>
         </methods>
       </class> <!-- SoftwareTesting.NewSeleniumFrameWork.SubmitOrder -->
